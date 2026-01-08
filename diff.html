@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raw Brand Media | Creative & Digital Agency</title>
+  <meta name="description" content="Raw Brand Media is a premium creative and digital agency in Nairobi specializing in branding, graphic design, and digital marketing." />
+  <meta name="keywords" content="Raw Brand Media, branding agency Nairobi, graphic design Kenya, digital marketing agency" />
+  <meta property="og:title" content="Raw Brand Media | Creative & Digital Agency" />
+  <meta property="og:description" content="We build powerful brands through strategy, design, and digital marketing." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --dark: #0b0b0b;
+      --dark-2: #141414;
+      --gold: #d4af37;
+      --gold-soft: #bfa12f;
+      --text-light: #eaeaea;
+      --text-muted: #b5b5b5;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: var(--dark);
+      color: var(--text-light);
+      line-height: 1.7;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    header {
+      background: linear-gradient(180deg, #000000, #111111);
+      padding: 1.5rem 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+    }
+
+    .logo { font-size: 1.5rem; font-weight: 700; color: var(--gold); }
+
+    nav a { margin-left: 1.8rem; font-size: 0.95rem; color: var(--text-muted); }
+    nav a:hover { color: var(--gold); }
+
+    .hero {
+      padding: 6rem 8%;
+      text-align: center;
+      background: radial-gradient(circle at top, #1a1a1a, #000000);
+    }
+
+    .hero h1 { font-size: 3rem; color: var(--gold); }
+
+    .btn {
+      display: inline-block;
+      padding: 0.8rem 2.2rem;
+      border-radius: 30px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-soft));
+      color: #000;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+    }
+
+    section { padding: 5rem 8%; }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .service-box {
+      background: var(--dark-2);
+      padding: 2rem;
+      border-radius: 14px;
+      border: 1px solid rgba(212, 175, 55, 0.15);
+    }
+
+    .contact-form {
+      max-width: 500px;
+      margin: 0 auto;
+      display: grid;
+      gap: 1rem;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      padding: 0.8rem 1rem;
+      border-radius: 8px;
+      border: 1px solid rgba(212, 175, 55, 0.2);
+      background: #0f0f0f;
+      color: var(--text-light);
+    }
+
+    .whatsapp {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background: #25d366;
+      color: #000;
+      padding: 14px 18px;
+      border-radius: 50px;
+      font-weight: 600;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+      z-index: 200;
+    }
+
+    footer {
+      padding: 2rem 8%;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+  
+    html { scroll-behavior: smooth; }
+
+    .portfolio {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .portfolio-item {
+      background: var(--dark-2);
+      padding: 2rem;
+      border-radius: 14px;
+      border: 1px solid rgba(212, 175, 55, 0.15);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .portfolio-item:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(212,175,55,0.15);
+    }
+
+    .portfolio-item h4 {
+      color: var(--gold);
+      margin-bottom: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Raw Brand Media</div>
+        <nav>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>We Build Powerful Brands</h1>
+    <p>
+      Raw Brand Media is a creative and digital agency delivering bold branding, compelling design, and strategic digital marketing solutions that elevate businesses.
+    </p>
+    <a href="#contact" class="btn">Start Your Project</a>
+  </section>
+
+  <section id="services">
+    <div class="section-title">
+      <h2>Our Services</h2>
+      <p>What we do best</p>
+    </div>
+
+    <div class="services">
+      <div class="service-box">
+        <h3>Brand Identity</h3>
+        <p>Logo design, brand guidelines, and visual identity systems that position your brand for authority and growth.</p>
+      </div>
+      <div class="service-box">
+        <h3>Graphic Design</h3>
+        <p>Posters, flyers, brochures, social media creatives, and marketing materials with impact.</p>
+      </div>
+      <div class="service-box">
+        <h3>Digital Marketing</h3>
+        <p>Strategic content, online campaigns, and brand visibility solutions tailored for modern businesses.</p>
+      </div>
+      <div class="service-box">
+        <h3>Training & Consultancy</h3>
+        <p>Professional training in graphic design and digital marketing for individuals and organizations.</p>
+      </div>
+    </div>
+  </section>
+
+    <section id="about">
+    <div class="about">
+      <div class="about-text">
+        <h3>About Raw Brand Media</h3>
+        <p>
+          Raw Brand Media is driven by creativity, strategy, and purpose. We partner with businesses to create brands that are not only visually appealing but also strategically positioned for long-term success.
+        </p>
+        <p>
+          Our approach blends design excellence with market insight to deliver results that speak.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <div class="section-title">
+      <h2>Our Work</h2>
+      <p>Selected projects & brand experiences</p>
+    </div>
+
+    <div class="portfolio">
+      <div class="portfolio-item">
+        <h4>Corporate Branding</h4>
+        <p>Complete brand identity systems for growing businesses.</p>
+      </div>
+      <div class="portfolio-item">
+        <h4>Marketing Campaigns</h4>
+        <p>High-conversion digital & print marketing creatives.</p>
+      </div>
+      <div class="portfolio-item">
+        <h4>Social Media Design</h4>
+        <p>Engaging visuals built for modern social platforms.</p>
+      </div>
+    </div>
+  </section>
+
+    <section class="cta" id="contact">
+    <h2 style="color: var(--gold); margin-bottom: 1rem;">Let’s Work Together</h2>
+    <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Ready to elevate your brand? Send us a message.</p>
+
+    <form class="contact-form" action="https://formspree.io/f/yourformid" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" rows="4" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+    <a href="https://wa.me/254700000000" class="whatsapp">Chat on WhatsApp</a>
+
+  <footer>
+    © 2026 Raw Brand Media. All Rights Reserved.
+  </footer>
+
+  <script>
+    const revealItems = document.querySelectorAll('.service-box, .portfolio-item');
+    const revealOnScroll = () => {
+      const triggerBottom = window.innerHeight * 0.85;
+      revealItems.forEach(item => {
+        const boxTop = item.getBoundingClientRect().top;
+        if (boxTop < triggerBottom) {
+          item.style.opacity = '1';
+          item.style.transform = 'translateY(0)';
+        }
+      });
+    };
+
+    revealItems.forEach(item => {
+      item.style.opacity = '0';
+      item.style.transform = 'translateY(40px)';
+      item.style.transition = 'all 0.6s ease';
+    });
+
+    window.addEventListener('scroll', revealOnScroll);
+    revealOnScroll();
+  </script>
+</body>
+</html>
